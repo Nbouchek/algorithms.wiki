@@ -38,31 +38,28 @@ public class BinaryGap {
 <details><summary>Solution in Python</summary>
 <p>
 
-```java
-public class BinaryGap {
-   public int solution(int N) {
-     int max = 0;
-     int count = -1;
-     int r = 0;
-     
-     while (N > 0) {
-        // get right most bit & shift right
-	r = N & 1;
-	N = N >> 1;
+```python
+def solution(N):
 
-	if (0 == r && count >= 0) {
-	   count++;
-	}
-
-        if (1 == r) {
-	   max = count > max ? count : max;
-	   count = 0;
-	}
-     }
-
-     return max;
-   }
-}
+    cnt = 0
+    result = 0
+    found_one = False
+ 
+    i = N    
+         
+    while i:
+        if i & 1 == 1:
+            if (found_one == False):
+                found_one = True
+            else:
+                result = max(result,cnt)
+            cnt = 0
+        else:
+            cnt += 1
+        i >>= 1
+    
+    return result
+    pass
 ```
 </p></details>
 
