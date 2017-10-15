@@ -57,6 +57,11 @@ def solution(N):
         i >>= 1
     
     return longest
+
+if __name__== "__main__":
+    N = 20241
+    print "{0:b}".format(N)
+    print solution(N)
 ```
 
 ## Complexity
