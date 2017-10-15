@@ -31,13 +31,13 @@ public class BinaryGapDemo {
    public static void main(String[] args) {
       BinaryGap binaryGap = new BinaryGap();
       Integer integer = 657642;
-      System.out.println("N = " + Integer.toBinaryString(integer) + "; binaryGap = " + binaryGap.solution(integer));
+      System.out.println("N = " + Integer.toBinaryString(integer) + ";\n Longest binaryGap = " + binaryGap.solution(integer));
    }
 }
 ```
 
 `
-N = 10100000100011101010;`<br/>`binaryGap = 5`
+N = 10100000100011101010;`<br/>`Longest binaryGap = 5`
 
 ## Python
 
