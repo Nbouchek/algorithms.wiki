@@ -15,29 +15,28 @@ Find the longest sequence of zeros in a binary representation of an integer.
 <p>
 
 ```java
-public class BinaryGap {
-   public int solution(int N) {
-     int max = 0;
-     int count = -1;
-     int r = 0;
-     
-     while (N > 0) {
-        // get right most bit & shift right
-	r = N & 1;
-	N = N >> 1;
+```java
+public int solution(int number) {
+   int longestSequence = 0;
+   int count = -1;
+   int rightBit = 0;
 
-	if (0 == r && count >= 0) {
-	   count++;
-	}
+   while (number > 0) {
+      // get right most bit & shift right
+      rightBit = number & 1;
+      number = number >> 1;
 
-        if (1 == r) {
-	   max = count > max ? count : max;
-	   count = 0;
-	}
-     }
+      if (0 == rightBit && count >= 0) {
+         count++;
+      }
 
-     return max;
+      if (1 == rightBit) {
+         longestSequence = count > longestSequence ? count : longestSequence;
+	 count = 0;
+      }
    }
+
+   return longestSequence;
 }
 ```
 </p></details>
