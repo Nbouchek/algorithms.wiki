@@ -32,7 +32,7 @@ public class BinaryGap {
 
    | Time                 | Space               | Score |
    | -------------------- |:-------------------:| -----:|
-   | **O(n×log(n) + m)**  | **O(n×log(n) + m)** | 1600% |
+   | **O(log(n))**        | **O(1)**            | 100%  |
 
 ### Lesson 2 Arrays
 * OddOccurrencesInArray
