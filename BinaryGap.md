@@ -6,14 +6,13 @@ class BinaryGap {
    public int solution(int number) {
       int longestSequence = 0;
       int count = -1;
-      int rightBit = 0;
+      int righMostBit = 0;
 
       while (number > 0) {
-         // get right most bit & shift right
-         rightBit = number & 1;
+         righMostBit = number & 1;                    //// get right most bit & shift right
          number = number >> 1;
 
-         if (rightBit == 0 && count >= 0) {
+         if (righMostBit == 0 && count >= 0) {
             count++;
          }
 
@@ -56,7 +55,7 @@ def solution(N):
         if i & 1 == 1:
             if (found_one == False):               # a one is found set the flag to true
                 found_one = True
-            else:                                  # increase the counter
+            else:                                  
                 longest = max(longest, count)      # compare to the current max and reset when it is the case
             count = 0
         else:
