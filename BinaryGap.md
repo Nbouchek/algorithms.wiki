@@ -37,8 +37,8 @@ public class BinaryGapDemo {
 ```
 
 `
-N = 10100000100011101010; binaryGap = 5
-`
+N = 10100000100011101010;`
+` binaryGap = 5`
 
 ## Python
 
