@@ -1,3 +1,5 @@
+
+***
 # Algorithms
 ## [1. Codidlity](https://codility.com/programmers/)
 ### Lesson 1 Iterations
@@ -5,7 +7,11 @@
 
 Find the longest sequence of zeros in a binary representation of an integer.
 
-<details><summary>Solution in Java</summary>
+
+
+<div class="begin-examples"></div>
+
+<details><summary>   1. Solution in Java</summary>
 <p>
 
 ```java
@@ -35,7 +41,7 @@ public class BinaryGap {
 }
 ```
 </p></details>
-<details><summary>Solution in Python</summary>
+<details><summary> 2. Solution in Python</summary>
 <p>
 
 ```python
@@ -143,3 +149,6 @@ def solution(N):
 ###  Lesson 17 Dynamic programming
 * NumberSolitaire (respectable)
 * MinAbsSum (ambitious)
+
+***
+ 
