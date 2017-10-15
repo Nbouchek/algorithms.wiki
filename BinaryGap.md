@@ -1,26 +1,39 @@
+## Main idea
+Use the rightmost bit
 ## Java
 ```java
-public int solution(int number) {
-   int longestSequence = 0;
-   int count = -1;
-   int rightBit = 0;
+public class BinaryGap {
+   public int solution(int number) {
+      int longestSequence = 0;
+      int count = -1;
+      int rightBit = 0;
 
-   while (number > 0) {
-      // get right most bit & shift right
-      rightBit = number & 1;
-      number = number >> 1;
+      while (number > 0) {
+         // get right most bit & shift right
+         rightBit = number & 1;
+         number = number >> 1;
 
-      if (0 == rightBit && count >= 0) {
-         count++;
+         if (0 == rightBit && count >= 0) {
+            count++;
+         }
+
+         if (1 == rightBit) {
+            longestSequence = count > longestSequence ? count : longestSequence;
+            count = 0;
+         }
       }
 
-      if (1 == rightBit) {
-         longestSequence = count > longestSequence ? count : longestSequence;
-	 count = 0;
-      }
+      return longestSequence;
    }
+}
 
-   return longestSequence;
+public class BinaryGapDemo {
+   public static void main(String[] args) {
+
+      BinaryGap binaryGap = new BinaryGap();
+      Integer integer = 657642;
+      System.out.println("N = " + Integer.toBinaryString(integer) + "; binaryGap = " + binaryGap.solution(integer));
+   }
 }
 ```
 ## Python
