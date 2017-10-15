@@ -71,6 +71,7 @@ if __name__== "__main__":
 ### Output
 `
 10100000100011101010
+
 5
 `
 ## Complexity
