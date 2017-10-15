@@ -17,7 +17,7 @@ class BinaryGap {
             count++;
          }
 
-         if (1 == rightBit) {
+         if (rightBit == 1) {
             longestSequence = count > longestSequence ? count : longestSequence;
             count = 0;
          }
