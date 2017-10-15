@@ -1,3 +1,4 @@
+## Java
 ```java
 public int solution(int number) {
    int longestSequence = 0;
@@ -21,4 +22,26 @@ public int solution(int number) {
 
    return longestSequence;
 }
+```
+## Python
+```python
+def solution(N):
+    count = 0
+    longest = 0
+    found_one = False
+ 
+    i = N    
+         
+    while i:
+        if i & 1 == 1:
+            if (found_one == False):
+                found_one = True
+            else:
+                longest = max(longest,count)
+            count = 0
+        else:
+            count += 1
+        i >>= 1
+    
+    return longest
 ```
