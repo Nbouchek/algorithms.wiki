@@ -74,6 +74,8 @@ if __name__== "__main__":
 N = 10100000100011101010` <br/>
 `longestGap = 5`
 
+<a href="http://tpcg.io/QxK4V1" target="_blank">Here is a live Demo</a>
+
 ## Complexity
 
    | Time                 | Space               | Score |
