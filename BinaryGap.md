@@ -9,16 +9,16 @@ class BinaryGap {
       int righMostBit = 0;
 
       while (number > 0) {
-         righMostBit = number & 1;                    //// get right most bit & shift right
-         number = number >> 1;
+         righMostBit = number & 1;                                   // get right most bit & 
+         number = number >> 1;                                       // shift right
 
          if (righMostBit == 0 && count >= 0) {
             count++;
          }
 
          if (rightBit == 1) {
-            longestSequence = count > longestSequence ? count : longestSequence;
-            count = 0;
+            if(count > longestSequence) { longestSequence = count;} // increment if count is greater than the longest
+            count = 0;                                              // reset count
          }
       }
 
