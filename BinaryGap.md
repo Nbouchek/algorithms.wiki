@@ -2,7 +2,7 @@
 Use the rightmost bit
 ## Java
 ```java
-public class BinaryGap {
+class BinaryGap {
    public int solution(int number) {
       int longestSequence = 0;
       int count = -1;
@@ -39,10 +39,7 @@ public class BinaryGapDemo {
 `
 N = 10100000100011101010;`<br/>`Longest binaryGap = 5`
 
-<a href="http://tpcg.io/UHigmO" target="_blank">Live Demo</a>
-
-
-[You can compile and execute the above code here:](https://www.tutorialspoint.com/compile_java_online.php)
+<a href="http://tpcg.io/r81vou" target="_blank">Live Demo</a>
 
 ## Python
 
