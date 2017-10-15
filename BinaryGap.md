@@ -13,7 +13,7 @@ class BinaryGap {
          rightBit = number & 1;
          number = number >> 1;
 
-         if (0 == rightBit && count >= 0) {
+         if (rightBit == 0 && count >= 0) {
             count++;
          }
 
@@ -54,14 +54,14 @@ def solution(N):
          
     while i:
         if i & 1 == 1:
-            if (found_one == False):
+            if (found_one == False):               # a one is found set the flag to true
                 found_one = True
-            else:
-                longest = max(longest,count)
+            else:                                  # increase the counter
+                longest = max(longest, count)      # compare to the current max and reset when it is the case
             count = 0
         else:
-            count += 1
-        i >>= 1
+            count += 1                             # zero is found, so oncrement the counter
+        i >>= 1                                    # right-shift
     
     return longest
 
