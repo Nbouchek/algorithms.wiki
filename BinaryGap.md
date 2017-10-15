@@ -39,6 +39,8 @@ public class BinaryGapDemo {
 `
 N = 10100000100011101010;`<br/>`Longest binaryGap = 5`
 
+[You can compile and execute the above code here:](https://www.tutorialspoint.com/compile_java_online.php)
+
 ## Python
 
 ```python
