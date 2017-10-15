@@ -29,13 +29,14 @@ public class BinaryGap {
 
 public class BinaryGapDemo {
    public static void main(String[] args) {
-
       BinaryGap binaryGap = new BinaryGap();
       Integer integer = 657642;
       System.out.println("N = " + Integer.toBinaryString(integer) + "; binaryGap = " + binaryGap.solution(integer));
    }
 }
 ```
+
+N = 10100000100011101010; binaryGap = 5
 ## Python
 ```python
 def solution(N):
@@ -63,7 +64,12 @@ if __name__== "__main__":
     print "{0:b}".format(N)
     print solution(N)
 ```
+### Output
+`
+10100000100011101010
 
+5
+`
 ## Complexity
 
    | Time                 | Space               | Score |
