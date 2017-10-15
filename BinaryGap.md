@@ -45,3 +45,9 @@ def solution(N):
     
     return longest
 ```
+
+## Complexity
+
+   | Time                 | Space               | Score |
+   | -------------------- |:-------------------:| -----:|
+   | **O(log(n))**        | **O(1)**            | 100%  |
