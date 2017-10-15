@@ -40,9 +40,8 @@ public class BinaryGap {
 
 ```python
 def solution(N):
-
-    cnt = 0
-    result = 0
+    count = 0
+    longest = 0
     found_one = False
  
     i = N    
@@ -52,14 +51,13 @@ def solution(N):
             if (found_one == False):
                 found_one = True
             else:
-                result = max(result,cnt)
-            cnt = 0
+                longest = max(longest,count)
+            count = 0
         else:
-            cnt += 1
+            count += 1
         i >>= 1
     
-    return result
-    pass
+    return longest
 ```
 </p></details>
 
