@@ -64,14 +64,13 @@ def solution(N):
     return longest
 
 if __name__== "__main__":
-    N = 20241
-    print "{0:b}".format(N)
-    print solution(N)
+    N = 657642
+    print "N = " + "{0:b}".format(N) + "\nlongestGap = " + str(solution(N))
 ```
 ### Output
 `
-10100000100011101010
-5
+N = 10100000100011101010
+longestGap = 5
 `
 ## Complexity
 
