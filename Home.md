@@ -2,6 +2,12 @@
 ## [1. Codidlity](https://codility.com/programmers/)
 ### Lesson 1 Iterations
 * **BinaryGap**
+
+Find the longest sequence of zeros in a binary representation of an integer.
+
+<details><summary>Solution in Java</summary>
+<p>
+
 ```java
 public class BinaryGap {
    public int solution(int N) {
@@ -28,6 +34,38 @@ public class BinaryGap {
    }
 }
 ```
+</p></details>
+<details><summary>Solution in Python</summary>
+<p>
+
+```java
+public class BinaryGap {
+   public int solution(int N) {
+     int max = 0;
+     int count = -1;
+     int r = 0;
+     
+     while (N > 0) {
+        // get right most bit & shift right
+	r = N & 1;
+	N = N >> 1;
+
+	if (0 == r && count >= 0) {
+	   count++;
+	}
+
+        if (1 == r) {
+	   max = count > max ? count : max;
+	   count = 0;
+	}
+     }
+
+     return max;
+   }
+}
+```
+</p></details>
+
 * **Complexity**
 
    | Time                 | Space               | Score |
