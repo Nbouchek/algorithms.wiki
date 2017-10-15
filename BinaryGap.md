@@ -37,7 +37,7 @@ public class BinaryGapDemo {
 ```
 
 `
-N = 10100000100011101010;`
+N = 10100000100011101010;`<br/><br/>
 ` binaryGap = 5`
 
 ## Python
@@ -69,7 +69,7 @@ if __name__== "__main__":
 ```
 ### Output
 `
-N = 10100000100011101010
+N = 10100000100011101010 <br/><br/>
 longestGap = 5
 `
 ## Complexity
