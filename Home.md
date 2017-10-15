@@ -15,7 +15,6 @@ Find the longest sequence of zeros in a binary representation of an integer.
 <p>
 
 ```java
-```java
 public int solution(int number) {
    int longestSequence = 0;
    int count = -1;
