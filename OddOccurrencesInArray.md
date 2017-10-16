@@ -1,5 +1,5 @@
 ## Main idea
-
+* **Use binary xor**
 ## Java
 ```java
 class OddOccurrencesInArray {
