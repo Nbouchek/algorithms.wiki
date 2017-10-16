@@ -6,8 +6,8 @@ class OddOccurrencesInArray {
    public int solution(int[] A) {
       int res = 0;
       for (int elem: A) { res ^= elem;}
-	 return res;
-      }
+      return res;
+   }
 }
 
 public class OddOccurrencesInArrayDemo {
@@ -28,34 +28,21 @@ N = 10100000100011101010;`<br/>`Longest binaryGap = 5`
 ## Python
 
 ```python
-def solution(N):
-    count = 0
-    longest = 0
-    found_one = False
- 
-    i = N    
-         
-    while i:
-        if i & 1 == 1:
-            if (found_one == False):               # a one is found set the flag to true
-                found_one = True
-            else:                                  
-                longest = max(longest, count)      # compare to the current max and reset when it is the case
-            count = 0
-        else:
-            count += 1                             # zero is found, so oncrement the counter
-        i >>= 1                                    # right-shift
+def solution(A):
+    res = 0 
+    for elem in A:
+        res ^=elem
     
-    return longest
+    return res
 
 if __name__== "__main__":
-    N = 657642
-    print "N = " + "{0:b}".format(N) + "\nlongestGap = " + str(solution(N))
+    A = [1, 7, 2, 2, 3, 3, 4, 5, 5, 4, 7]
+    print  "A = " + str(A) + " " + "\nOddOcurence = " + str(solution(A))
 ```
 ### Output
 `
-N = 10100000100011101010` <br/>
-`longestGap = 5`
+A = [1, 7, 2, 2, 3, 3, 4, 5, 5, 4, 7] ` <br/>
+`OddOcurence = 1`
 
 <a href="http://tpcg.io/QxK4V1" target="_blank">Here is a live Demo</a>
 
