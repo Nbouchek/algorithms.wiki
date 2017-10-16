@@ -20,8 +20,7 @@ public class OddOccurrencesInArrayDemo {
 }
 ```
 
-`
-N = 10100000100011101010;`<br/>`Longest binaryGap = 5`
+`7`
 
 <a href="http://tpcg.io/F1K178" target="_blank">Live Demo</a>
 
