@@ -43,7 +43,8 @@ if __name__== "__main__":
 A = [1, 7, 2, 2, 3, 3, 4, 5, 5, 4, 7] ` <br/>
 `OddOcurence = 1`
 
-<a href="http://tpcg.io/QxK4V1" target="_blank">Here is a live Demo</a>
+<a href="http://tpcg.io/8wyyGb" target="_blank">Live Demo</a>
+
 
 ## Complexity
 
